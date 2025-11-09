@@ -21,7 +21,7 @@ export default function Login() {
       if (res.ok && data.message === "Login successful") {
         alert("Login successful!");
 
-        // ✅ Store token in localStorage
+        //  Store token in localStorage
         localStorage.setItem("token", data.token);
 
         navigate("/home");
